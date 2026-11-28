@@ -17,6 +17,7 @@ import Login from "./pages/Login";
 import Register from "./pages/Register";
 import Booking from "./pages/Booking";
 import About from "./pages/About"; 
+import Transportation from './pages/Transportation';
 
 function App() {
   return (
@@ -33,6 +34,7 @@ function App() {
           <Route path="/register" element={<Register />} />
           <Route path="/booking" element={<Booking />} />
           <Route path="/about" element={<About />} /> 
+          <Route path="/transportation" element={<Transportation />} />
         </Routes>
       </Router>
     </CartProvider>

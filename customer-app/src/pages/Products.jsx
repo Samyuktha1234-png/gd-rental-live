@@ -224,7 +224,7 @@ export default function Products() {
       {cart.length > 0 && (
         <div style={{ position: 'fixed', bottom: '30px', right: '30px', zIndex: 1000 }}>
           <button 
-            onClick={() => navigate('/booking')}
+            onClick={() => navigate('/transportation')}
             style={{ padding: '15px 25px', backgroundColor: '#0ea5e9', color: 'white', border: 'none', borderRadius: '8px', fontSize: '16px', cursor: 'pointer', boxShadow: '0 4px 6px rgba(0,0,0,0.1)' }}
           >
             Proceed to Checkout ({cart.reduce((sum, item) => sum + item.cartQuantity, 0)} items) →
